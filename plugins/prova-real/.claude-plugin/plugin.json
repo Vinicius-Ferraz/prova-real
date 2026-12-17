@@ -1,0 +1,7 @@
+{
+  "name": "prova-real",
+  "version": "0.1.0",
+  "description": "Confere se os testes da IA provam mesmo o que dizem provar: regra, teste, estrago, mentira e outro conferente.",
+  "author": { "name": "Vinicius Ferraz" },
+  "license": "MIT"
+}

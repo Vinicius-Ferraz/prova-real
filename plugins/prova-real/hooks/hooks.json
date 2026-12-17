@@ -1,0 +1,13 @@
+{
+  "description": "Durante a prova real, o conferente só mexe na cópia. Fora dela, não interfere.",
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "Bash|Edit|Write",
+        "hooks": [
+          { "type": "command", "command": "sh \"${CLAUDE_PLUGIN_ROOT}/hooks/so-na-copia.sh\"", "timeout": 20 }
+        ]
+      }
+    ]
+  }
+}

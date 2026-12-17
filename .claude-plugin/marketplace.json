@@ -1,0 +1,12 @@
+{
+  "name": "vinicius-ferraz",
+  "owner": { "name": "Vinicius Ferraz" },
+  "description": "Ferramentas do canal Vinicius Ferraz para conferir o que a IA entrega.",
+  "plugins": [
+    {
+      "name": "prova-real",
+      "source": "./plugins/prova-real",
+      "description": "Confere se os testes da IA provam mesmo o que dizem provar."
+    }
+  ]
+}
